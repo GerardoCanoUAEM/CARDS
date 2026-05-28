@@ -1,0 +1,6 @@
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #3b52ec 0%, #a23bf0 50%, #f6416c 100%);
+  min-height: 100vh;
+  font-family: sans-serif;
+}
